@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Property Turkey Listings | Turkish Classified</title>
+    <meta
+      name="description"
+      content="Explore verified property listings in Turkey — apartments, villas, and investments for sale or rent. Trusted by thousands through Turkish Classified."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50 text-gray-800">
+<!-- Navbar -->
+<header class="bg-white shadow-sm fixed w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+    <a href="https://turkishclassified.com" class="flex items-center">
+      <img
+        src="https://turkishclassified.com/storage/app/logo/logo-6693c83e242da.webp"
+        alt="Turkish Classified Logo"
+        class="w-auto h-12"
+      />
+    </a>
+
+    <nav class="hidden md:flex gap-6 text-sm font-medium items-center">
+      <a href="#about" class="hover:text-emerald-600">About</a>
+      <a href="#services" class="hover:text-emerald-600">Services</a>
+      <a href="#locations" class="hover:text-emerald-600">Locations</a>
+      <a href="#contact" class="hover:text-emerald-600">Contact</a>
+      <a
+        href="https://turkishclassified.com/category/turkey-property-for-sale"
+        class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-md"
+      >
+        View Listings
+      </a>
+    </nav>
+  </div>
+</header>
+
+   <!-- Hero with Google Map Background -->
+<section class="relative h-[90vh] flex items-center justify-center text-center overflow-hidden">
+  <!-- Google Map Background -->
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11616926.631473567!2d24.998637274458375!3d38.95975941801462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14caa3c6f8b3d50b%3A0xc0b5d6fbc396d79!2sTurkey!5e0!3m2!1sen!2str!4v1696274999999!5m2!1sen!2str"
+    width="100%"
+    height="100%"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    class="absolute inset-0 w-full h-full"
+  ></iframe>
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 text-white max-w-2xl px-6">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">
+      Explore Property Listings Across Turkey 🇹🇷
+    </h2>
+    <p class="mb-6 text-lg">
+      Discover homes, villas, and investments for sale or rent — from Antalya
+      to Istanbul — all verified by Turkish Classified.
+    </p>
+    <div class="flex flex-wrap justify-center gap-3">
+      <a
+        href="https://turkishclassified.com/category/turkey-property-for-sale"
+        class="bg-emerald-500 px-6 py-3 rounded-md font-semibold hover:bg-emerald-600 transition"
+        >Buy Property in Turkey</a
+      >
+      <a
+        href="https://turkishclassified.com/category/turkey-property-for-rent"
+        class="bg-white text-emerald-700 px-6 py-3 rounded-md font-semibold hover:bg-gray-100 transition"
+        >Rent Property in Turkey</a
+      >
+    </div>
+  </div>
+</section>
+
+    <!-- About -->
+    <section id="about" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h3 class="text-3xl font-bold mb-4 text-emerald-600">
+            Why Invest in Antalya?
+          </h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Antalya, the pearl of the Mediterranean, is one of Turkey’s most
+            attractive real estate markets. Its stunning beaches, rich culture,
+            and high rental yields make it ideal for both living and investing.
+          </p>
+          <ul class="grid grid-cols-2 gap-3 text-gray-700">
+            <li>🏖️ Seaside Apartments</li>
+            <li>💸 Great ROI</li>
+            <li>🌅 Holiday Villas</li>
+            <li>🌍 Easy Foreign Ownership</li>
+          </ul>
+        </div>
+        <img
+          src="https://cdn.beachradar.com/beaches/Europe/konyaalti-beach-turkey-3.jpg"
+          alt="Antalya Property View"
+          class="rounded-2xl shadow-lg object-cover w-full h-80"
+        />
+      </div>
+    </section>
+    
+<!-- Featured Properties -->
+<section id="properties" class="py-20 bg-white text-center">
+  <h2 class="text-4xl font-bold text-emerald-600 mb-4">🏝️ Featured Properties in Antalya</h2>
+  <p class="text-gray-600 max-w-3xl mx-auto mb-14">
+    Handpicked homes from Antalya’s most sought-after districts — from beach villas in Alanya to modern apartments in Lara.
+  </p>
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
+    <!-- Property Card -->
+    <div class="relative bg-white rounded-2xl overflow-hidden shadow hover:shadow-2xl transition-transform transform hover:-translate-y-1">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80" alt="Luxury Villa in Konyaaltı" class="w-full h-full object-cover hover:scale-110 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow">Featured</span>
+      </div>
+      <div class="p-5 text-left">
+        <h3 class="text-lg font-semibold text-gray-800">Luxury Villa in Konyaaltı</h3>
+        <p class="text-gray-500 text-sm mb-2">€480,000 • 3 Beds • Sea View</p>
+        <a href="https://turkishclassified.com/free-ads/konyaalti/324191" class="text-emerald-600 font-semibold hover:underline">View Details →</a>
+      </div>
+    </div>
+
+    <!-- Property Card -->
+    <div class="relative bg-white rounded-2xl overflow-hidden shadow hover:shadow-2xl transition-transform transform hover:-translate-y-1">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Modern Apartment in Lara" class="w-full h-full object-cover hover:scale-110 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow">Hot Deal</span>
+      </div>
+      <div class="p-5 text-left">
+        <h3 class="text-lg font-semibold text-gray-800">Modern Apartment in Lara</h3>
+        <p class="text-gray-500 text-sm mb-2">€260,000 • 2 Beds • Pool Access</p>
+        <a href="https://turkishclassified.com/free-ads/lara/8074174" class="text-emerald-600 font-semibold hover:underline">View Details →</a>
+      </div>
+    </div>
+
+<!-- Property Card -->
+<div class="relative bg-white rounded-2xl overflow-hidden shadow hover:shadow-2xl transition-transform transform hover:-translate-y-1">
+  <div class="relative h-56 overflow-hidden">
+    <img
+      src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=800&q=80"
+      alt="Beachfront Villa in Alanya"
+      class="w-full h-full object-cover hover:scale-110 transition duration-500"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow">Sea Front</span>
+  </div>
+  <div class="p-5 text-left">
+    <h3 class="text-lg font-semibold text-gray-800">Beachfront Villa in Alanya</h3>
+    <p class="text-gray-500 text-sm mb-2">€650,000 • 4 Beds • Private Beach</p>
+    <a
+      href="https://turkishclassified.com/free-ads/alanya/324190"
+      class="text-emerald-600 font-semibold hover:underline"
+      >View Details →</a
+    >
+  </div>
+</div>
+
+    <!-- Property Card -->
+    <div class="relative bg-white rounded-2xl overflow-hidden shadow hover:shadow-2xl transition-transform transform hover:-translate-y-1">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80" alt="Golf Residence in Belek" class="w-full h-full object-cover hover:scale-110 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow">Golf View</span>
+      </div>
+      <div class="p-5 text-left">
+        <h3 class="text-lg font-semibold text-gray-800">Golf Residence in Belek</h3>
+        <p class="text-gray-500 text-sm mb-2">€370,000 • 3 Beds • Golf & Spa Access</p>
+        <a href="https://turkishclassified.com/free-ads/belek/321580" class="text-emerald-600 font-semibold hover:underline">View Details →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Locations -->
+<section id="locations" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold text-emerald-600 mb-10">
+      Explore Antalya’s Best Locations
+    </h3>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+      <!-- Antalya -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🏙️ <a href="https://turkishclassified.com/free-ads/antalya/323777" class="hover:underline">Antalya City</a>
+        </h4>
+        <p class="text-gray-600">
+          The vibrant heart of the Turkish Riviera — Antalya blends modern city life with ancient history, a bustling harbor, and golden beaches. Perfect for investors and families alike.
+        </p>
+      </div>
+
+      <!-- Alanya -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🌴 <a href="https://turkishclassified.com/free-ads/alanya/324190" class="hover:underline">Alanya</a>
+        </h4>
+        <p class="text-gray-600">
+          Famous for its sandy beaches and castle views, Alanya is a coastal paradise with affordable apartments, strong tourism, and great rental potential.
+        </p>
+      </div>
+
+      <!-- Side -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🏛️ <a href="https://turkishclassified.com/free-ads/side/301238" class="hover:underline">Side</a>
+        </h4>
+        <p class="text-gray-600">
+          A mix of ancient ruins and modern beachfront resorts — Side is ideal for holiday homes and rental investments near the Mediterranean.
+        </p>
+      </div>
+
+      <!-- Belek -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          ⛳ <a href="https://turkishclassified.com/free-ads/belek/321580" class="hover:underline">Belek</a>
+        </h4>
+        <p class="text-gray-600">
+          Home to world-class golf courses and 5-star resorts, Belek attracts luxury buyers and investors seeking high-end property near Antalya.
+        </p>
+      </div>
+
+      <!-- Lara -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🏖️ <a href="https://turkishclassified.com/free-ads/lara/8074174" class="hover:underline">Lara</a>
+        </h4>
+        <p class="text-gray-600">
+          Known for its long sandy beach and luxury hotels, Lara offers stylish villas and modern flats just minutes from Antalya city center.
+        </p>
+      </div>
+
+      <!-- Kemer -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          ⛰️ <a href="https://turkishclassified.com/free-ads/kemer/308220" class="hover:underline">Kemer</a>
+        </h4>
+        <p class="text-gray-600">
+          Surrounded by mountains and the sea, Kemer is a scenic coastal town perfect for peaceful living and nature lovers.
+        </p>
+      </div>
+
+      <!-- Kaş -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🌅 <a href="https://turkishclassified.com/free-ads/kas/308948" class="hover:underline">Kaş</a>
+        </h4>
+        <p class="text-gray-600">
+          A charming seaside village with boutique hotels and bohemian vibes — Kaş is a top spot for exclusive villas with sea views.
+        </p>
+      </div>
+
+      <!-- Mahmutlar -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🏢 <a href="https://turkishclassified.com/free-ads/mahmutlar/304964" class="hover:underline">Mahmutlar</a>
+        </h4>
+        <p class="text-gray-600">
+          A fast-growing suburb of Alanya offering affordable apartments, strong rental demand, and an international community.
+        </p>
+      </div>
+
+      <!-- Kalkan -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🐚 <a href="https://turkishclassified.com/free-ads/kalkan/3241914" class="hover:underline">Kalkan</a>
+        </h4>
+        <p class="text-gray-600">
+          Luxury hillside villas with infinity pools and spectacular sea views — Kalkan is Antalya’s gem for high-end living and investment.
+        </p>
+      </div>
+      
+<!-- Aksu -->
+<div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+  <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+    🌾 <a href="https://turkishclassified.com/free-ads/aksu/324192" class="hover:underline">Aksu</a>
+  </h4>
+  <p class="text-gray-600">
+    A growing investment hotspot with new residential projects, Aksu offers peaceful living close to Antalya Airport and the sandy beaches of Lara.
+  </p>
+</div>
+
+<!-- Lara -->
+<div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+  <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+    🏖️ <a href="https://turkishclassified.com/free-ads/manavgat/304854
+4" class="hover:underline">Manavgat</a>
+  </h4>
+  <p class="text-gray-600">
+    Famous for its golden beaches, luxury resorts, and modern seafront apartments, Lara is one of Antalya’s most desirable districts for property buyers.
+  </p>
+</div>
+
+      <!-- Konyaaltı -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold text-emerald-600 mb-2">
+          🌇 <a href="https://turkishclassified.com/free-ads/konyaalti/324191" class="hover:underline">Konyaaltı</a>
+        </h4>
+        <p class="text-gray-600">
+          A modern coastal district in central Antalya, famous for its long beach promenade, new apartments, and city convenience.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold text-emerald-600 mb-6">🌟 Our Real Estate Services</h3>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-14">
+      Buy, sell, or rent property in Antalya with trusted professionals.  
+      Transparent, secure, and designed for your lifestyle and investment goals.
+    </p>
+
+    <div class="grid gap-8 md:grid-cols-3">
+      <!-- BUY -->
+      <div class="relative bg-white rounded-2xl shadow-md hover:shadow-2xl transition duration-300 overflow-hidden group">
+        <div
+          class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=800&q=80')] bg-cover bg-center opacity-10 group-hover:opacity-20 transition"
+        ></div>
+        <div class="relative p-8 flex flex-col justify-between h-full">
+          <div>
+            <div class="text-4xl mb-3">🏠</div>
+            <h4 class="text-2xl font-semibold text-emerald-600 mb-3">Buy Property</h4>
+            <p class="text-gray-600 mb-4">
+              Browse verified apartments and villas across Antalya — from sea-view homes in Konyaaltı
+              to modern residences in Lara.  
+              Enjoy full <strong>legal and purchase support</strong> with our expert team.
+            </p>
+          </div>
+          <a
+            href="https://turkishclassified.com/category/turkey-property-for-sale"
+            class="text-emerald-500 font-medium hover:underline"
+            >🔎 View Properties →</a
+          >
+        </div>
+      </div>
+
+      <!-- SELL -->
+      <div class="relative bg-white rounded-2xl shadow-md hover:shadow-2xl transition duration-300 overflow-hidden group">
+        <div
+          class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80')] bg-cover bg-center opacity-10 group-hover:opacity-20 transition"
+        ></div>
+        <div class="relative p-8 flex flex-col justify-between h-full">
+          <div>
+            <div class="text-4xl mb-3">💼</div>
+            <h4 class="text-2xl font-semibold text-emerald-600 mb-3">Sell Property</h4>
+            <p class="text-gray-600 mb-4">
+              Sell faster with <strong>professional marketing, valuation, and photography</strong>.  
+              Reach thousands of buyers locally and abroad through
+              <a href="https://turkishclassified.com" class="text-emerald-500 hover:underline">TurkishClassified.com</a>.
+            </p>
+          </div>
+          <a href="https://turkishclassified.com/category/turkey-commercial-property
+" class="text-emerald-500 font-medium hover:underline">🚀 List Your Business →</a>
+        </div>
+      </div>
+
+      <!-- RENT -->
+      <div class="relative bg-white rounded-2xl shadow-md hover:shadow-2xl transition duration-300 overflow-hidden group">
+        <div
+          class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80')] bg-cover bg-center opacity-10 group-hover:opacity-20 transition"
+        ></div>
+        <div class="relative p-8 flex flex-col justify-between h-full">
+          <div>
+            <div class="text-4xl mb-3">🏡</div>
+            <h4 class="text-2xl font-semibold text-emerald-600 mb-3">Rent & Manage</h4>
+            <p class="text-gray-600 mb-4">
+              Find or manage rentals with ease — from long-term apartments to short-stay villas.  
+              We handle <strong>tenant screening, cleaning, and maintenance</strong> for peace of mind.
+            </p>
+          </div>
+          <a
+            href="https://turkishclassified.com/category/turkey-property-for-rent"
+            class="text-emerald-500 font-medium hover:underline"
+            >🏖️ Find Rentals →</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Testimonials -->
+    <section class="py-16 text-emerald-600 text-center">
+      <h2 class="text-3xl font-bold mb-8">What Our Clients Say</h2>
+      <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <p class="italic mb-4 text-gray-600">
+            “Professional service and great communication. Found our dream villa
+            in 2 weeks!”
+          </p>
+          <h3 class="font-semibold">— Sarah & James, UK</h3>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <p class="italic mb-4 text-gray-600">
+            “Excellent rental management. Reliable and transparent throughout.”
+          </p>
+          <h3 class="font-semibold">— Ahmed, UAE</h3>
+        </div>
+      </div>
+    </section>
+    
+  <!-- How It Works -->
+<section class="py-20 bg-white text-center">
+  <h2 class="text-3xl font-bold text-emerald-600 mb-10">🌿 How It Works</h2>
+
+  <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+    <!-- Step 1 -->
+    <div class="p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition">
+      <div class="flex justify-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-14 h-14 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0h6" />
+        </svg>
+      </div>
+      <h3 class="font-semibold text-lg mb-2 text-gray-800">Browse Listings</h3>
+      <p class="text-gray-600">
+        Explore verified, up-to-date property listings across Antalya —  
+        from beachfront villas to modern city apartments.
+      </p>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition">
+      <div class="flex justify-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-14 h-14 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path d="M18 20a2 2 0 002-2v-5a2 2 0 00-2-2h-2a2 2 0 01-2-2V6a2 2 0 00-2-2H8a2 2 0 00-2 2v3a2 2 0 01-2 2H2v5a2 2 0 002 2h14z" />
+        </svg>
+      </div>
+      <h3 class="font-semibold text-lg mb-2 text-gray-800">Connect with Agents</h3>
+      <p class="text-gray-600">
+        Talk to our friendly, bilingual property experts for personalized  
+        advice on buying, selling, or renting your dream home.
+      </p>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition">
+      <div class="flex justify-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-14 h-14 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+      <h3 class="font-semibold text-lg mb-2 text-gray-800">Close Confidently</h3>
+      <p class="text-gray-600">
+        Get complete support with <strong>legal paperwork, escrow,</strong>  
+        and safe property transfer — stress-free and secure.
+      </p>
+    </div>
+  </div>
+</section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 bg-emerald-50">
+      <div
+        class="max-w-4xl mx-auto px-6 bg-white rounded-2xl shadow-lg p-8 text-center"
+      >
+        <h3 class="text-3xl font-bold text-emerald-600 mb-4">Contact Us</h3>
+        <p class="text-gray-600 mb-8">
+          Whether you want to buy, sell or rent — our Antalya real estate experts
+          are ready to help you today.
+        </p>
+
+        <p class="text-lg mb-4">
+          📧
+          <a
+            href="mailto:info@turkishclassified.com"
+            class="text-emerald-600 hover:underline"
+            >info@turkishclassified.com</a
+          ><br />
+          📱
+          <a
+            href="https://wa.me/905525959459"
+            class="text-emerald-600 hover:underline"
+            >+90 552 59 59 4 59</a>
+        </p>
+
+        <a
+          href="https://turkishclassified.com"
+          class="inline-block mt-4 bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-3 rounded-md font-semibold"
+          > Property Turkey Listings</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 text-sm text-center py-6">
+      <p>© 2025 TurkishClassified.com — Turkish iClassified, Antalya. All rights reserved.</p>
+      <div class="mt-2 space-x-4">
+        <a href="https://antalya-real-estate.pages.dev
+" class="hover:text-white">Homes in Antalya</a>
+        <a
+          href="https://turkishclassified.com/category/turkey-property-for-sale/apartment"
+          class="hover:text-white"
+          >Buy Apartment</a
+        >
+        <a
+          href="https://turkishclassified.com/category/turkey-property-for-rent/apartment"
+          class="hover:text-white"
+          >Rent Flat</a
+        >
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </div>
+    </footer>
+  </body>
+</html>
